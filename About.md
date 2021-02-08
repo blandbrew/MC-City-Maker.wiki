@@ -2,10 +2,10 @@
 This application is not endorsed, sanctioned, supported, or affiliated with Minecraft or Microsoft in any way. 
 This software is use at your own risk and comes with no warranties or guarantees of any kind.
 
-**Established:** November 2020
-**Creator:** Blandofgod
-**Code:**  WPF/C#/.Net 5.0+
-**UI Code:** WPF XAML (Will migrate to MAUI in 2022)
+* **Established:** November 2020
+* **Creator:** Blandofgod
+* **Code:**  WPF/C#/.Net 5.0+
+* **UI Code:** WPF XAML (Will migrate to MAUI in 2022)
 
 This application is a complete reformat of the MC City Builder WinForms application.  WinForms limitations prevented the application from expanding so the design decision was made to retool the application into WPF.  This wiki will serve as the internal documentation.
 
