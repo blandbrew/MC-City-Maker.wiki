@@ -1,0 +1,1 @@
+This page lays out standardizations for code and documentation.
