@@ -13,4 +13,14 @@ Building classes further categorize the types of structures that will be built, 
 * Commercial
 * Industrial
 * Municipalities
-* 
+* Landmarks
+
+### Building Type
+
+*  Residential
+   * Single-family Home
+   * Condo
+   * Apartment Building
+   * Residential Highrise
+   * Tiny Home
+   * 
