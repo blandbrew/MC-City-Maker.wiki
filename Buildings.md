@@ -21,10 +21,22 @@ Building classes further categorize the types of structures that will be built, 
 
 *  Residential
    * Single-family Home
+     * Colonial
+     * Ranch
+     * Split-Level
+     * A-Frame
    * Condo
+     * Large Condominium
+     * Small Condominium
    * Apartment Building
+     * Small Apartment Building
+     * Large Apartment Building
    * Residential High-rise
+     * Luxury High-rise
+     * Standard High-rise
    * Tiny Home
+     * trailer
+     * stationary
    
 * Commercial
   * Skyscraper
@@ -43,6 +55,9 @@ Building classes further categorize the types of structures that will be built, 
 
 * Government
   * Protection
+    * Police
+    * Fire
+    * Hospital
   * Administrative
   * Judicial
 
