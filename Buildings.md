@@ -13,6 +13,7 @@ Building classes further categorize the types of structures that will be built, 
 * Commercial
 * Industrial
 * Government
+* Educational
 * Recreational
 * Landmarks
 
