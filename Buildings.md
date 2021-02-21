@@ -54,4 +54,16 @@ Building classes further categorize the types of structures that will be built, 
   * Park
   * Gym
 
+* Landmark
+  * Eiffel Tower
+  * Statue of Liberty
+  * Arc de Triomphe 
+  * Parthenon
+  * Big Ben
+  * Space Needle
+  * Sydney Opera House
+  * Empire State Building
+  * Pyramids
+  * Washington Monument
+  * CN Tower
 
