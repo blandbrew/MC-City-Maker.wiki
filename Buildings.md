@@ -12,7 +12,8 @@ Building classes further categorize the types of structures that will be built, 
 * Residential
 * Commercial
 * Industrial
-* Municipalities
+* Government
+* Recreational
 * Landmarks
 
 ### Building Type
@@ -21,6 +22,36 @@ Building classes further categorize the types of structures that will be built, 
    * Single-family Home
    * Condo
    * Apartment Building
-   * Residential Highrise
+   * Residential High-rise
    * Tiny Home
-   * 
+   
+* Commercial
+  * Skyscraper
+  * Small Business
+  * Office building
+  * Retail
+  * Hotel and Lodging
+  * Restaurant
+  * Airport
+
+* Industrial
+  * Warehouse
+  * Power Plant
+  * Port
+  * Factory
+
+* Government
+  * Protection
+  * Administrative
+  * Judicial
+
+* Educational
+  * School
+  * University
+
+* Recreational
+  * Sports
+  * Park
+  * Gym
+
+
